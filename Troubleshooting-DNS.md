@@ -1,6 +1,6 @@
 # Troubleshooting DNS 1 : les clients ne parviennent pas à résoudre les noms de woodytoys.lab
 
-- **Auteur** : Louis [NOM]
+- **Auteur** : Louis Degand
 - **Date** : 26/11/2026
 - **Usage des IAGs** : orthographe, mise en page et reformulation du rapport (voir [section 5](#5-usage-des-iags))
 
